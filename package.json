@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "description": "文字特效实验室 — 基于 Unicode 组合符与字形变换的前端文字特效工作台",
-  "license": "LicenseRef-MITNC-1.0",
+  "license": "LicenseRef-MITNC-1.1",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
