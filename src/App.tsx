@@ -36,7 +36,7 @@ export default function App() {
         </div>
       </main>
       <footer className="site-footer">
-        <span>Glyph Lab v0.1.0 · MIT</span>
+        <span>Glyph Lab v0.1.0 · MITNC-1.0 · NO CLAUDE</span>
         <span>组合符属于 Unicode \p{'{M}'}，剥离它们即可还原原文；不同系统字体渲染略有差异</span>
       </footer>
     </div>

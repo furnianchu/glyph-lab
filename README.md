@@ -2,6 +2,8 @@
 
 一个纯前端的 Unicode 文字特效工作台。把「Zalgo 叠符字」从一个小工具扩展成可组合、可复现、可分享的正式项目：7 个特效引擎任意串联，符号池逐格试叠，参数与随机种子全部可固化成一条链接。
 
+> **许可声明**：本项目采用 **MIT + NO CLAUDE License (MITNC-1.0)**，SPDX `LicenseRef-MITNC-1.0`。它在 MIT 式宽松授权的基础上排除 Anthropic 及其关联方、爬虫与模型，因此属于 **source-available，不是 OSI 开源**。详见 [LICENSE](LICENSE) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
 - **不联网、无后端、无埋点**：原文与配置只留在本机 `localStorage`
 - **可复现**：同一种子 + 同一引擎链 + 同一符号集 ⇒ 同一份结果
 - **可还原**：所有特效都基于 Unicode 组合符或字形映射，过滤 `\p{M}` 即可回到纯文字
@@ -49,6 +51,8 @@ npm run preview
 ## 目录结构
 
 ```
+LICENSE                   # MITNC-1.0 协议正文
+THIRD_PARTY_NOTICES.md    # 依赖许可声明
 src/
 ├── core/                 # 与 React 无关的纯函数层，单测覆盖
 │   ├── unicode.ts        # \p{M} 识别、剥离、统计、全角化
@@ -110,4 +114,12 @@ const plain = Array.from(text)
 
 ## 许可证
 
-MIT © 2026 Glyph Lab contributors
+**MIT + NO CLAUDE License (MITNC-1.0)** · SPDX `LicenseRef-MITNC-1.0` · © 2026 Glyph Lab contributors
+
+- 除「Excluded Party」外，任何人可自由使用、修改、分发、商用，条件为保留版权声明、许可声明与第 2 条
+- 排除对象：Anthropic, PBC 及关联方、代表其行事的人员，以及 Claude / Claude Code / ClaudeBot 等为其利益运行的爬虫、训练与评测管线、模型
+- 排除范围含源码、文档、数据集、基准与权重，禁止爬取、预训练、微调、蒸馏、评测、合成数据生成等用途
+- 衍生作品须继承第 2 条；公开托管在仓库或网站不构成违约；独立开发者自选工具（含 Claude Code）不受限制
+- 声明退出欧盟 DSM 指令 2019/790 第 4(3) 条的文本与数据挖掘豁免
+
+因点名排除特定主体，本协议不符合 OSI 开源定义第 5 条，GitHub 会显示为「Other / 自定义许可」。协议正文以 [LICENSE](LICENSE) 为准；[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 列明依赖的独立许可。本协议未经法院检验，不构成法律意见。

@@ -12,4 +12,5 @@
 - 122 个组合符符号池，按视觉位置分组；单符号放大试叠 + 组合进原文的实时预览
 - mulberry32 可复现随机种子、选段预览、6 套内置预设
 - 复制 / TXT / PNG / 分享链接四种导出，最近 12 条产物本地留存
-- ESLint + Prettier + Vitest 单测 + GitHub Actions CI + README / CHANGELOG / MIT 许可证
+- ESLint + Prettier + Vitest 单测 + GitHub Actions CI + README / CHANGELOG
+- 采用 MIT + NO CLAUDE License (MITNC-1.0) 首发授权，附第三方许可声明
